@@ -5,11 +5,23 @@ body {
     color:maroon;
     text-align:center;
 }
-p {
+.card {
+    background-color:rgb(245, 203, 203);
     color:black;
     text-align:justify;
     font-family: Arial, sans-serif;
     font-size: 15px;
+    padding: 20px;
+    border: 2px solid maroon;
+    border-radius: 15px;
+    margin: 50px 50px;
+}
+.bucket {
+    background-color:rgb(245, 203, 203);
+    padding: 20px;
+    border: 2px solid maroon;
+    border-radius: 15px;
+    margin: 50px 50px;
 }
 .skills {
     color:black;
@@ -72,6 +84,10 @@ p {
     line-height: 1.5;
 }
 img {
+    background-color:rgb(245, 203, 203);
+    padding: 20px 420px;
+    border: 2px solid maroon;
+    border-radius: 15px;
     margin: 0 auto;
     display: block;
     border-radius: 15px;
